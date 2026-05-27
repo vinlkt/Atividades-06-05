@@ -69,13 +69,14 @@ botao7.addEventListener("click", function () {
 // 7
 
 let botao8 = document.getElementById("botao8");
-
-let novoItem = document.createElement("li");
+let lista7 = document.getElementById("lista7");
 
 botao8.addEventListener("click", function () {
-  novoItem.textContent = "Morango";
+  let itemAdionar = document.createElement("li");
 
-  lista.appendChild(novoItem);
+  itemAdionar.textContent = "Morango";
+
+  lista7.appendChild(itemAdionar);
 });
 
 // 8
